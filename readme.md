@@ -1,11 +1,90 @@
-# Here I am 0x18
+<div id="top"></div>
 
-I've been passionate about software since I was 12 and have been constantly honing my skills. People often call me "Crazy Man" – perhaps because of my intense dedication to my work.
+<!-- PROFILE HEADER -->
+<br />
+<div align="center">
 
-👨‍💻 While coding, I always have a coffee by my side and party music playing in the background. My go-to operating system has been Windows, but I'm currently exploring the realms of Linux. Hopefully, I'll get the hang of it soon! 😄
+  <h3 align="center">Mert Ali Özbey</h3>
 
-I've always been a solitary person, and it seems I might stay that way. But in the world of code, I find my crowd.
+  <a href="mailto:mertozbeydev@gmail.com">
+    Mail
+  </a>
+  ·
+  <a href="https://ludoscripts.com">
+    Active Project
+  </a>
 
-💻 Professionally, I excel in Javascript. I'm excited to share my journey and learnings here.
+  <p align="center">
+    JavaScript & React Focused Full-Stack Developer <br/>
+    Data Analyst · AI Expert
+    <br />
+    <a href="#projects"><strong>Projects »</strong></a>
+  </p>
+</div>
 
-Looking forward to connecting with fellow enthusiasts and explorers in this digital universe!
+---
+
+## About Me // Hakkımda
+
+Anaokulundan beri bilgisayar başındayım. Yazılım benim için sadece bir meslek değil, uzun yıllardır hayatın doğal bir parçası.  
+Ana uzmanlık alanım **JavaScript** ve **React** tabanlı projeler olsa da; backend, veri analizi ve yapay zekâ tarafında da aktif olarak üretim yapıyorum.
+
+Modern web uygulamaları, API geliştirme, veriyle çalışan sistemler ve ölçeklenebilir mimariler üzerine yoğunlaşıyorum.  
+Amacım yalnızca “çalışan” değil, **doğru, sürdürülebilir ve temiz** yazılım üretmek.
+
+---
+
+<div id="projects"></div>
+
+## Active Projects // Aktif Projelerim
+
+Şu anda aktif olarak geliştirdiğim ana proje:
+
+[![ludoscripts](https://img.shields.io/badge/ludoscripts.com-ACTIVE-brightgreen?style=flat-square&logo=appveyor&labelColor=000000&logo=Web&logoColor=white)](https://ludoscripts.com)
+
+> Bunun dışında private ya da paylaşmayı tercih etmediğim birçok proje bulunmaktadır.
+
+---
+
+## Expertise // Uzmanlık Alanlarım
+
+- **JavaScript (ES6+)**
+- **React**
+- **Node.js & API Development**
+- **Python**
+- **Data Analysis**
+- **AI / Machine Learning**
+- **MongoDB**
+- **SQL**
+- **RESTful APIs**
+
+---
+
+## Tech Stack
+
+![javascript](https://img.shields.io/badge/JavaScript-★★★★★-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![react](https://img.shields.io/badge/React-★★★★★-61DAFB?style=for-the-badge&logo=react&logoColor=000)
+![nodejs](https://img.shields.io/badge/Node.js-★★★★☆-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![python](https://img.shields.io/badge/Python-★★★★☆-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![mongodb](https://img.shields.io/badge/MongoDB-★★★★☆-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![sql](https://img.shields.io/badge/SQL-★★★☆☆-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+
+---
+
+## Philosophy // Yaklaşımım
+
+- Temiz ve okunabilir kod
+- Ölçeklenebilir mimariler
+- Gerçek problemler için pratik çözümler
+- Sürekli öğrenme ve üretim
+
+---
+
+## Contact Me // Bana Ulaşın
+
+- 📩 **Mail:** [mertozbeydev@gmail.com](mailto:mertozbeydev@gmail.com)
+- 🌐 **Active Project:** [https://ludoscripts.com](https://ludoscripts.com)
+
+---
+
+<p align="right">(<a href="#top">back to top</a>)</p>
