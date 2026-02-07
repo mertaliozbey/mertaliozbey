@@ -40,7 +40,9 @@ Amacım yalnızca “çalışan” değil, **doğru, sürdürülebilir ve temiz*
 
 Şu anda aktif olarak geliştirdiğim ana proje:
 
-[![ludoscripts](https://img.shields.io/badge/ludoscripts.com-ACTIVE-brightgreen?style=flat-square&logo=appveyor&labelColor=000000&logo=Web&logoColor=white)](https://ludoscripts.com)
+[![ludoscripts](https://img.shields.io/badge/ludoscripts.com-OFFLINE-red?style=flat-square&logo=appveyor&labelColor=000000&logo=Web&logoColor=white)](https://ludoscripts.com)
+[![melikoi.com](https://img.shields.io/badge/melikoi.com-ACTIVE-brightgreen?style=flat-square&logo=appveyor&labelColor=000000&logo=Web&logoColor=white)](https://melikoi.com)
+
 
 > Bunun dışında private ya da paylaşmayı tercih etmediğim birçok proje bulunmaktadır.
 
